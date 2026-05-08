@@ -1,0 +1,10 @@
+<header class="header">
+    <div class="logo">
+        <h1>{{ title }}</h1>
+        <span class="tagline">{{ subtitle }}</span>
+    </div>
+    <div class="stats">
+        <span class="user-count">Usuarios: {{ userCount }}</span>
+    </div>
+    <button class="refresh-button" (click)="refreshCount()">Actualizar Conteo</button>
+</header>

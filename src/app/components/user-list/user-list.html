@@ -1,0 +1,10 @@
+<div>
+    @for (user of Users(); track user.id) {
+        <p>{{ user.nombre }}</p>
+        <p>{{ user.email }}</p>
+        <p>{{ user.apellido}}</p>
+    }
+    @empty {
+        <p>No hay usuarios disponibles.</p>
+    }
+</div>
